@@ -42,10 +42,19 @@ This is deliberately simple. Known next steps (tracked as follow-up work):
 - Calendar view and Google Calendar export
 - Server-side persistence and accounts (possibly on our Lab 13 VPS)
 
+## Tests
+
+The scheduling logic has a dependency-free smoke test:
+
+```
+node test/smoke-test.js
+```
+
 ## Project layout
 
 ```
-index.html   page structure: forms, assignment list, warnings, schedule
-style.css    styling (no framework)
-app.js       state, persistence, scheduling, and rendering logic
+index.html        page structure: forms, assignment list, warnings, schedule
+style.css         styling (no framework)
+app.js            state, persistence, scheduling, and rendering logic
+test/smoke-test.js  node smoke test for the scheduling logic
 ```
